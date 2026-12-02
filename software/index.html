@@ -52,6 +52,11 @@ sitemap: true
               Documentation
             </a>
             {% endif %}
+            {% if tool.atlas %}
+            <a href="{{ tool.atlas }}" class="btn btn-sm" style="border: 1px solid #052049; color: #052049;" target="_blank" rel="noopener">
+              Interactive Atlas
+            </a>
+            {% endif %}
             {% if tool.pypi %}
             <a href="{{ tool.pypi }}" class="btn btn-sm btn-outline-secondary" target="_blank" rel="noopener">
               PyPI
