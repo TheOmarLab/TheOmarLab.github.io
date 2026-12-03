@@ -6,6 +6,7 @@ Allow: /
 
 # Sitemap location
 Sitemap: https://www.omar-lab.com/sitemap.xml
+Sitemap: https://www.omar-lab.com/sitemap-sctrial.xml
 
 # Disallow development/build artifacts
 Disallow: /.git/
