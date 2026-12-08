@@ -1,5 +1,6 @@
 ---
 name: sctrial
+order: 1
 title: "sctrial: Participant-Level Differential Analysis for Longitudinal Single-Cell Experiments"
 description: "Python package for participant-level differential analysis of longitudinal single-cell RNA-seq data. Implements difference-in-differences, paired comparisons, and cross-sectional contrasts with pseudobulk aggregation."
 github: "https://github.com/TheOmarLab/sctrial"
