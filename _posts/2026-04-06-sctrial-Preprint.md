@@ -13,6 +13,6 @@ Longitudinal single-cell RNA sequencing studies in clinical trials and translati
 
 We applied sctrial to five independent datasets spanning melanoma immunotherapy, COVID-19 severity, BNT162b2 vaccination, AML chemotherapy, and CAR-T therapy. Across these studies, sctrial identified immune programs whose direction and magnitude differed across therapeutic and disease contexts, while benchmarking analyses showed that many associations highlighted by conventional cell-level workflows were attenuated or no longer supported when inference was performed at the participant level.
 
-The package is available on [PyPI](https://pypi.org/project/sctrial/), [conda-forge](https://anaconda.org/conda-forge/sctrial), and [GitHub](https://github.com/TheOmarLab/sctrial), with full documentation at [omar-lab.com/sctrial](https://www.omar-lab.com/sctrial/).
+The package is available on [PyPI](https://pypi.org/project/sctrial/) and [GitHub](https://github.com/TheOmarLab/sctrial), with full documentation at [omar-lab.com/sctrial](https://www.omar-lab.com/sctrial/).
 
 <img src="/static/img/pub/Vasanthakumari_2026.png" alt="sctrial overview" class="img-fluid" loading="lazy">
